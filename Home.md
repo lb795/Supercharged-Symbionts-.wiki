@@ -1,0 +1,14 @@
+https://scied.ucar.edu/learning-zone/air-quality/what-is-air-quality
+https://www.farmfundr.com/blog/how-to-make-money-in-agriculture
+https://www.seattletimes.com/sponsored/pacific-salmon-depend-on-a-healthy-connected-stream-system/
+https://mississippirivernetwork.salsalabs.org/july2020newsletter
+https://www.nationalfisherman.com/noaa-expects-average-sized-gulf-of-mexico-dead-zone-this-summer
+https://www.theguardian.com/world/2023/jul/15/europe-heatwave-red-alerts-italy-cities-weather
+https://www.sierraclub.org/planet/2017/01/lets-not-let-socals-history-smog-repeat-itself
+https://www.britannica.com/story/coral-bleaching-a-threat-to-our-reefs
+https://scied.ucar.edu/learning-zone/climate-change-impacts/water-cycle-climate-change
+https://cropwatch.unl.edu/weed-control-essential-protect-potential-wheat-yield-unl-cropwatch-aug-16-2013
+https://researchfeatures.com/the-nc-far-sustainable-solutions-growing-pressures-agriculture/
+https://www.pinterest.es/pin/777926535614008334/
+https://www.youtube.com/watch?v=gM1JjMToKDQ
+https://www.researchgate.net/figure/The-different-parts-of-sustainable-agriculture_fig2_358817800
