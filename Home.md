@@ -12,3 +12,10 @@ https://researchfeatures.com/the-nc-far-sustainable-solutions-growing-pressures-
 https://www.pinterest.es/pin/777926535614008334/
 https://www.youtube.com/watch?v=gM1JjMToKDQ
 https://www.researchgate.net/figure/The-different-parts-of-sustainable-agriculture_fig2_358817800
+https://www.farmprogress.com/commentary/ask-these-3-questions-about-major-capital-projects
+https://www.agric.wa.gov.au/climate-change/reducing-nitrous-oxide-emissions-agricultural-soils-western-australia
+https://web.uri.edu/theatre/productions/monty-pythons-spamalot/
+https://www.shutterstock.com/search/girl-microscope-vector
+https://imgbin.com/png/rwepcSgv/ted-eureka-university-college-of-engineering-pngv
+https://www.istockphoto.com/vector/isolated-orange-tree-on-white-background-gm1127278822-297050979
+https://en.wikipedia.org/wiki/Root_nodule
